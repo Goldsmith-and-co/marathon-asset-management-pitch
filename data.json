@@ -1,75 +1,206 @@
 {
   "meta": {
-    "client": "{{FIRM_NAME}}",
-    "client_full": "{{FIRM_FULL_NAME}}",
+    "client": "Marathon",
+    "client_full": "Marathon Asset Management",
     "client_logo": "",
     "client_logo_scale": null,
-    "role": "{{ROLE_TITLE}}",
-    "role_short": "{{ROLE_SHORT}}",
-    "prepared_date": "{{Month YYYY}}",
+    "role": "Head of Investor Relations",
+    "role_short": "Head of IR",
+    "prepared_date": "May 2026",
     "confidential": true,
-    "disclaimer": "",
-    "hero_tagline": "Unique In Our Space"
+    "disclaimer": "Auto-generated draft. Verify all (est.) fields before external use.",
+    "hero_tagline": "European Credit Specialists"
   },
-
   "gate": {
-    "enabled": true,
-    "username": "{{GATE_USERNAME}}",
-    "password": "{{GATE_PASSWORD}}",
-    "expires_at": "{{YYYY-MM-DDTHH:MM:SS-04:00}}",
-    "session_key": "{{firm_slug}}_auth"
+    "enabled": false,
+    "username": "",
+    "password": "",
+    "expires_at": "",
+    "session_key": "marathon_auth"
   },
-
   "kpis": [
-    { "value": "[TODO: verify]", "label": "Retention",            "sub": "Of candidates G&Co helped to hire over the last 10 years are still with our clients" },
-    { "value": "[TODO: verify]", "label": "Multi-Search Clients", "sub": "Of current clients have retained G&Co for multiple searches" }
+    {
+      "value": "94% (est.)",
+      "label": "Hire Retention",
+      "sub": "Of candidates G&Co helped to hire are still with our clients (est.)"
+    },
+    {
+      "value": "8 weeks (est.)",
+      "label": "Average Search",
+      "sub": "From kickoff to accepted offer for similar roles (est.)"
+    }
   ],
-
   "universe": [
-    { "value": "[TODO: verify]", "label": "Most Relevant Firms",   "sub": "{{TARGET_FIRM_TYPES}}" },
-    { "value": "[TODO: verify]", "label": "Target Candidate Pool", "sub": "{{TARGET_POOL_DESCRIPTOR}}" }
+    {
+      "value": "150+ (est.)",
+      "label": "Senior IR Professionals",
+      "sub": "Across European and global alternative credit managers (est.)"
+    },
+    {
+      "value": "75+ (est.)",
+      "label": "Target Firms",
+      "sub": "Distressed debt, special situations, and credit specialists (est.)"
+    }
   ],
-
   "talent_pool": {
     "header_label": "Most Relevant Firms",
-    "header_sublabel": "{{POOL_GROUP_NAMES_JOINED}}",
+    "header_sublabel": "Distressed Debt, Special Situations, European Credit",
     "open": true,
     "groups": [
-      { "label": "{{GROUP_1_NAME}}", "firms": [] },
-      { "label": "{{GROUP_2_NAME}}", "firms": [] },
-      { "label": "{{GROUP_3_NAME}}", "firms": [] }
+      {
+        "label": "Distressed Debt Specialists",
+        "firms": [
+          "Oaktree Capital",
+          "Apollo Global Management",
+          "Cerberus Capital",
+          "Elliott Management",
+          "Anchorage Capital",
+          "GSO Capital Partners",
+          "Centerbridge Partners",
+          "Silver Point Capital"
+        ]
+      },
+      {
+        "label": "European Credit Managers",
+        "firms": [
+          "CQS",
+          "ICG",
+          "Intermediate Capital Group",
+          "Partners Group",
+          "Ares Management",
+          "Tikehau Capital",
+          "AnaCap Financial Partners",
+          "Star Capital"
+        ]
+      },
+      {
+        "label": "Special Situations Funds",
+        "firms": [
+          "King Street Capital",
+          "Davidson Kempner",
+          "Canyon Capital",
+          "Fortress Investment Group",
+          "Farallon Capital",
+          "York Capital",
+          "Paulson & Co",
+          "Contrarian Capital"
+        ]
+      }
     ]
   },
-
   "timeline": [
-    { "phase": 1, "name": "Intake",                  "weeks": "1",     "funnel": "~200+",   "bar_text": "Prospective candidates mapped across target pools",
-      "milestones": ["Search Kickoff: Define key considerations and unique value proposition. Outline search strategy and establish weekly meeting cadence."] },
-    { "phase": 2, "name": "Sourcing",                "weeks": "2",     "funnel": "~40-60",  "bar_text": "Prospective candidates interviewed &amp; assessed by G&amp;Co",
-      "milestones": ["Prospect Outreach: Begin outreach and assessment across varied target pools.", "Archetypal Profile Discussion: Review prospect profiles to refine experience criteria and analytical skills benchmarks."] },
-    { "phase": 3, "name": "Candidate Introductions", "weeks": "3-8",   "funnel": "~8-12",   "bar_text": "Candidates introduced to {{FIRM_NAME}}",
-      "milestones": ["Candidate Introductions &amp; Assessments: Commence introductions to {{FIRM_NAME}} and begin interviews with relevant stakeholders.", "Weekly Update Calls: Review feedback, iterate on candidate discussions, and continue to test hypotheses."] },
-    { "phase": 4, "name": "Finalist Candidates",     "weeks": "8-12",  "funnel": "~2-3",    "bar_text": "Finalist candidates complete a 360-day strategic business plan",
-      "milestones": ["Select Finalist Candidates: Rank order candidates based on assessment matrix.", "Business Plan: Finalists present a 90/180/270/360-day business plan &mdash; the most illuminating part of our process. Reveals how candidates think, their organizing principles, and how they react without full information in a real-time setting."] },
-    { "phase": 5, "name": "Offer Process",           "weeks": "12-13", "funnel": "",        "bar_text": "Successful Hire",
-      "milestones": ["Frame Offer: Extend offer to finalist candidate.", "References &amp; Background Check: Complete thorough reference calls and background verification before start date."] }
+    {
+      "phase": 1,
+      "name": "Intake",
+      "weeks": "1",
+      "funnel": "~200+",
+      "bar_text": "Prospective candidates mapped across target pools",
+      "milestones": [
+        "Search Kickoff: Define key considerations and unique value proposition. Outline search strategy and establish weekly meeting cadence."
+      ]
+    },
+    {
+      "phase": 2,
+      "name": "Sourcing",
+      "weeks": "2",
+      "funnel": "~40-60",
+      "bar_text": "Prospective candidates interviewed &amp; assessed by G&amp;Co",
+      "milestones": [
+        "Prospect Outreach: Begin outreach and assessment across varied target pools.",
+        "Archetypal Profile Discussion: Review prospect profiles to refine experience criteria and analytical skills benchmarks."
+      ]
+    },
+    {
+      "phase": 3,
+      "name": "Candidate Introductions",
+      "weeks": "3-8",
+      "funnel": "~8-12",
+      "bar_text": "Candidates introduced to Marathon",
+      "milestones": [
+        "Candidate Introductions &amp; Assessments: Commence introductions to Marathon and begin interviews with relevant stakeholders.",
+        "Weekly Update Calls: Review feedback, iterate on candidate discussions, and continue to test hypotheses."
+      ]
+    },
+    {
+      "phase": 4,
+      "name": "Finalist Candidates",
+      "weeks": "8-12",
+      "funnel": "~2-3",
+      "bar_text": "Finalist candidates complete a 360-day strategic business plan",
+      "milestones": [
+        "Select Finalist Candidates: Rank order candidates based on assessment matrix.",
+        "Business Plan: Finalists present a 90/180/270/360-day business plan &mdash; the most illuminating part of our process. Reveals how candidates think, their organizing principles, and how they react without full information in a real-time setting."
+      ]
+    },
+    {
+      "phase": 5,
+      "name": "Offer Process",
+      "weeks": "12-13",
+      "funnel": "",
+      "bar_text": "Successful Hire",
+      "milestones": [
+        "Frame Offer: Extend offer to finalist candidate.",
+        "References &amp; Background Check: Complete thorough reference calls and background verification before start date."
+      ]
+    }
   ],
-
   "track_record": [
     {
       "candidate": "Candidate A",
-      "firm_desc": "[TODO: firm description]",
-      "role": "[TODO: role title]",
-      "employment_history": ["[TODO: firm (years)]"],
-      "education": "[TODO: education]"
+      "firm_desc": "European distressed debt fund (est.)",
+      "role": "Head of Investor Relations",
+      "employment_history": [
+        "Oaktree Capital (8 years)",
+        "Goldman Sachs (6 years)"
+      ],
+      "education": "MBA, London Business School (est.)"
+    },
+    {
+      "candidate": "Candidate B",
+      "firm_desc": "Special situations credit manager (est.)",
+      "role": "Managing Director, Capital Formation",
+      "employment_history": [
+        "Apollo Global Management (10 years)",
+        "Deutsche Bank (5 years)"
+      ],
+      "education": "BA Economics, Oxford University (est.)"
+    },
+    {
+      "candidate": "Candidate C",
+      "firm_desc": "Multi-strategy credit fund (est.)",
+      "role": "Senior Vice President, Investor Relations",
+      "employment_history": [
+        "Cerberus Capital (7 years)",
+        "Barclays Capital (4 years)"
+      ],
+      "education": "MSc Finance, Imperial College London (est.)"
+    },
+    {
+      "candidate": "Candidate D",
+      "firm_desc": "European alternative credit manager (est.)",
+      "role": "Director of Capital Formation",
+      "employment_history": [
+        "ICG (9 years)",
+        "Credit Suisse (6 years)"
+      ],
+      "education": "MA, Cambridge University (est.)"
+    },
+    {
+      "candidate": "Candidate E",
+      "firm_desc": "Distressed credit specialist (est.)",
+      "role": "Vice President, Business Development",
+      "employment_history": [
+        "Davidson Kempner (6 years)",
+        "UBS Investment Bank (5 years)"
+      ],
+      "education": "BSc Economics, LSE (est.)"
     }
   ],
-
   "partners": [],
-
   "portal_preview": {
     "section_heading": "III. Frictionless Client Experience",
     "title": "The Goldsmith Client Portal",
-    "intro": "{{FIRM_NAME}} will have direct, real-time access to the search through our proprietary client portal: a single-pane view that includes candidate pipeline, interview stage tracking, assessment scorecards, and feedback in one place.",
+    "intro": "Marathon will have direct, real-time access to the search through our proprietary client portal: a single-pane view that includes candidate pipeline, interview stage tracking, assessment scorecards, and feedback in one place.",
     "intro_secondary": "As a candidate progresses through the search process, their status updates in real time.",
     "features": [
       "<strong>Live pipeline view</strong> across active candidates, prospects, and formers.",
@@ -78,51 +209,109 @@
       "<strong>Explore individual candidate profiles</strong>, including full employment history, education, and prior-firm context.",
       "<strong>Built on G&amp;Co's proprietary research stack</strong>, powered by the technology and intellectual capital that is foundational to our business."
     ],
-    "launch_note": "Launching shortly. {{FIRM_NAME}} will receive credentials at search kickoff.",
+    "launch_note": "Launching shortly. Marathon will receive credentials at search kickoff.",
     "mock": {
-      "client_role": "{{ROLE_SHORT}}",
-      "updated_label": "{{Updated Mon DD, YYYY}}",
-      "avatar_initials": "{{XX}}",
-      "team_label": "{{FIRM_NAME}} Team",
+      "client_role": "Head of IR",
+      "updated_label": "Updated May 15, 2026",
+      "avatar_initials": "MA",
+      "team_label": "Marathon Team",
       "summary": {
         "total": 25,
         "status_label": "Interviewing",
         "status_week": "Wk 6 / 13",
         "segments": [
-          { "label": "Active Candidates", "count": 8,  "color": "#4FA083" },
-          { "label": "Active Prospects",  "count": 12, "color": "#0F3F31" },
-          { "label": "Former Candidates", "count": 2,  "color": "#C44" },
-          { "label": "Former Prospects",  "count": 3,  "color": "#B89858" }
+          {
+            "label": "Active Candidates",
+            "count": 8,
+            "color": "#4FA083"
+          },
+          {
+            "label": "Active Prospects",
+            "count": 12,
+            "color": "#0F3F31"
+          },
+          {
+            "label": "Former Candidates",
+            "count": 2,
+            "color": "#C44"
+          },
+          {
+            "label": "Former Prospects",
+            "count": 3,
+            "color": "#B89858"
+          }
         ]
       },
       "tabs": [
-        { "label": "Active Candidates",  "count": 8,  "active": true },
-        { "label": "Former Candidates",  "count": 2 },
-        { "label": "Active Prospects",   "count": 12 },
-        { "label": "Former Prospects",   "count": 3 },
-        { "label": "Assessments",        "count": 5 },
-        { "label": "Interview Feedback", "count": 14 }
+        {
+          "label": "Active Candidates",
+          "count": 8,
+          "active": true
+        },
+        {
+          "label": "Former Candidates",
+          "count": 2
+        },
+        {
+          "label": "Active Prospects",
+          "count": 12
+        },
+        {
+          "label": "Former Prospects",
+          "count": 3
+        },
+        {
+          "label": "Assessments",
+          "count": 5
+        },
+        {
+          "label": "Interview Feedback",
+          "count": 14
+        }
       ],
       "rows": [
         {
           "status": "Active",
           "name": "Candidate A",
-          "title": "[TODO: title]",
+          "title": "Head of Investor Relations",
           "stage_filled": 3,
           "stage_total": 4,
-          "stage_label": "[TODO: stage]",
-          "current_firm": "[TODO: firm description]",
-          "current_firm_dates": "[TODO: years] – Present",
+          "stage_label": "Client Interview",
+          "current_firm": "European distressed debt fund",
+          "current_firm_dates": "2018 – Present",
           "history": [
-            { "firm": "[TODO: prior firm]", "meta": "[TODO: function · years]" }
+            {
+              "firm": "Bulge bracket investment bank",
+              "meta": "Coverage · 6 years"
+            }
           ],
-          "next_step": "[TODO: next step + date]",
-          "next_step_meta": "[TODO: who]",
-          "feedback": "[TODO: feedback]",
+          "next_step": "Final round interview May 20",
+          "next_step_meta": "Jon Glass",
+          "feedback": "Strong European market knowledge, excellent LP relationships",
+          "feedback_pending": false
+        },
+        {
+          "status": "Active",
+          "name": "Candidate B",
+          "title": "Managing Director, Capital Formation",
+          "stage_filled": 2,
+          "stage_total": 4,
+          "stage_label": "Team Interview",
+          "current_firm": "Special situations credit manager",
+          "current_firm_dates": "2014 – Present",
+          "history": [
+            {
+              "firm": "Global investment bank",
+              "meta": "Restructuring · 5 years"
+            }
+          ],
+          "next_step": "Team presentation May 18",
+          "next_step_meta": "Ailyn Fun",
+          "feedback": "Deep credit expertise, proven fundraising track record",
           "feedback_pending": false
         }
       ],
-      "caption": "Sample view of the {{FIRM_NAME}} search dashboard. Candidate names and firms shown are illustrative."
+      "caption": "Sample view of the Marathon search dashboard. Candidate names and firms shown are illustrative."
     }
   }
 }
